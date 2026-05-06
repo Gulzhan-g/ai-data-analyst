@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+# системное
+.DS_Store
+Thumbs.db
+
+# логи
+*.log
+
+# ключи и секреты
+*.key
+*.pem
