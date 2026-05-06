@@ -80,7 +80,7 @@ pip install -r requirements.txt
 ### 3. Create `.env` file
 
 ```env
-GEMINI_API_KEY=your_api_key_here
+GEMINI_API_KEY=api_key
 ```
 
 ---
