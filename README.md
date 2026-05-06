@@ -18,6 +18,8 @@ It was developed as a practical application of Prompt Engineering concepts, inte
 * Regional differences in credit card pricing and rewards
 * Segmentation of premium vs low-cost card markets
 ![Visualization](Visualizations.png)
+
+---
 AI-generated analysis: see `output.txt`
 ---
 Setup
