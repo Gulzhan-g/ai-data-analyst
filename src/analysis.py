@@ -73,7 +73,6 @@ plt.title("Top Issuers by Number of Cards")
 
 # plt.show()
 
-# AI_prompt_Key insights
 genai.configure(api_key=api_key)
 model = genai.GenerativeModel("models/gemini-flash-latest")
 
